@@ -1,0 +1,13 @@
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:JBM;src:url(fonts/jetbrains-mono-latin-800-normal.woff2);font-weight:800}
+:root{--ink:#0F1115;--ink2:#171A21;--line:#262B35;--paper:#F3EEE3;--paper2:#E6DFD0;--muted:#8B93A3;--green:#1FA463;--green2:#2FD07F;--red:#E5484D;--amber:#F0B429}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:transparent}
+.mono{font-family:JBM,monospace}
+.sans{font-family:Inter,'DM Sans',sans-serif}
+.slip{position:absolute;background:var(--paper);color:var(--ink);font-family:JBM,monospace;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,calc(100% - 28px) calc(100% - 14px),calc(100% - 42px) 100%,calc(100% - 56px) calc(100% - 14px),calc(100% - 70px) 100%,calc(100% - 84px) calc(100% - 14px),calc(100% - 98px) 100%,calc(100% - 112px) calc(100% - 14px),calc(100% - 126px) 100%,calc(100% - 140px) calc(100% - 14px),calc(100% - 154px) 100%,calc(100% - 168px) calc(100% - 14px),calc(100% - 182px) 100%,calc(100% - 196px) calc(100% - 14px),calc(100% - 210px) 100%,calc(100% - 224px) calc(100% - 14px),calc(100% - 238px) 100%,calc(100% - 252px) calc(100% - 14px),calc(100% - 266px) 100%,calc(100% - 280px) calc(100% - 14px),calc(100% - 294px) 100%,calc(100% - 308px) calc(100% - 14px),calc(100% - 322px) 100%,calc(100% - 336px) calc(100% - 14px),calc(100% - 350px) 100%,calc(100% - 364px) calc(100% - 14px),calc(100% - 378px) 100%,calc(100% - 392px) calc(100% - 14px),calc(100% - 406px) 100%,calc(100% - 420px) calc(100% - 14px),0 100%)}
+.rule{border-top:2px dashed rgba(15,17,21,.35);margin:14px 0}
+.stamp{position:absolute;font-family:JBM,monospace;font-weight:800;letter-spacing:.12em;border:5px solid currentColor;border-radius:10px;padding:6px 16px;mix-blend-mode:multiply;opacity:.92}

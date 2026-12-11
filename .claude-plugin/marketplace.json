@@ -1,0 +1,15 @@
+{
+  "name": "aijacob-receipts",
+  "description": "receipts: proof before your coding agent can say done.",
+  "owner": {
+    "name": "Athul Iyju Jacob",
+    "url": "https://github.com/aijacob"
+  },
+  "plugins": [
+    {
+      "name": "receipts",
+      "source": "./",
+      "description": "Blocks success claims (done, fixed, works, passing) that have no Receipt from a command run in the same turn."
+    }
+  ]
+}

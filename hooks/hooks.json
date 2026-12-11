@@ -1,0 +1,17 @@
+{
+  "description": "receipts: block success claims that have no proof from this turn",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/stop.mjs"],
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

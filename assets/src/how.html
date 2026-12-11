@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body{width:1400px;height:640px;overflow:hidden}
+.canvas{position:absolute;inset:0;background:var(--ink);border-radius:28px;overflow:hidden}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(243,238,227,.05) 1.2px,transparent 1.2px);background-size:24px 24px}
+h2{position:absolute;left:48px;top:36px;font-family:Inter;font-weight:700;font-size:30px;color:var(--paper);letter-spacing:-.02em}
+h2 span{color:var(--muted);font-weight:500;font-size:22px;margin-left:14px}
+.step{position:absolute;top:118px;width:220px;height:270px;background:#14171D;border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.n{font-family:JBM;font-weight:800;font-size:15px;color:var(--ink);background:var(--paper);width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.t{margin-top:16px;font-family:Inter;font-weight:700;font-size:23px;color:var(--paper);line-height:1.2;letter-spacing:-.01em}
+.d{margin-top:12px;font-family:Inter;font-weight:500;font-size:17px;color:#9AA2B1;line-height:1.45}
+.d code{font-family:JBM;font-size:15px;color:#D6DAE1;background:#1E222B;padding:1px 6px;border-radius:5px}
+.arrow{position:absolute;top:240px;width:34px;height:24px}
+.out{position:absolute;left:1104px;width:256px;border-radius:18px;padding:18px 20px}
+.allow{top:118px;height:128px;background:rgba(31,164,99,.10);border:1px solid rgba(31,164,99,.5)}
+.block{top:260px;height:128px;background:rgba(229,72,77,.10);border:1px solid rgba(229,72,77,.5)}
+.out .t{margin-top:0;font-size:22px}
+.allow .t{color:#7EF0B4}.block .t{color:#FF9EA1}
+.out .d{margin-top:8px;font-size:16px}
+.strip{position:absolute;left:48px;right:40px;top:428px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.chip{background:#14171D;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.chip .k{font-family:JBM;font-weight:700;font-size:15px;color:#FF9EA1;letter-spacing:.04em}
+.chip .v{margin-top:6px;font-family:Inter;font-weight:500;font-size:16.5px;color:#B9C0CC;line-height:1.4}
+.note{position:absolute;left:48px;top:586px;font-family:Inter;font-weight:500;font-size:16px;color:#6B7280}
+</style></head><body>
+<div class="canvas"><div class="dots"></div>
+<h2>How the Stop hook decides<span>runs locally, about 55 ms on a 5 MB transcript</span></h2>
+
+<div class="step" style="left:48px"><div class="n">1</div><div class="t">Agent ends its turn</div><div class="d">Claude Code runs the hook with the final message and the transcript path.</div></div>
+<svg class="arrow" style="left:276px" viewBox="0 0 34 24"><path d="M2 12h26M20 4l8 8-8 8" fill="none" stroke="#4B5260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="step" style="left:316px"><div class="n">2</div><div class="t">Find success claims</div><div class="d">&ldquo;fixed&rdquo;, &ldquo;tests pass&rdquo;, &ldquo;should work&rdquo;. Skips code, quotes, questions, negations and explanations.</div></div>
+<svg class="arrow" style="left:544px" viewBox="0 0 34 24"><path d="M2 12h26M20 4l8 8-8 8" fill="none" stroke="#4B5260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="step" style="left:584px"><div class="n">3</div><div class="t">Read only this turn</div><div class="d">Commands run since your last message, with their exit codes and output.</div></div>
+<svg class="arrow" style="left:812px" viewBox="0 0 34 24"><path d="M2 12h26M20 4l8 8-8 8" fill="none" stroke="#4B5260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="step" style="left:852px;width:200px"><div class="n">4</div><div class="t">Match proof</div><div class="d">Each claim needs a check that ran and passed. Each <code>Receipt:</code> must match a real command.</div></div>
+
+<div class="out allow"><div class="t">Allow</div><div class="d">No claim, proven claim, or marked <b style="color:#D6DAE1">Unverified:</b> with a reason.</div></div>
+<div class="out block"><div class="t">Block</div><div class="d">With the reason. The agent runs the check, fixes the code, or says it is not done.</div></div>
+
+<svg style="position:absolute;left:1052px;top:150px" width="52" height="210" viewBox="0 0 52 210"><path d="M2 103h18M20 103V30h22M20 103v73h22M34 22l8 8-8 8M34 168l8 8-8 8" fill="none" stroke="#4B5260" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="strip">
+  <div class="chip"><div class="k">NO PROOF</div><div class="v">A claim, and no verification command ran this turn.</div></div>
+  <div class="chip"><div class="k">FAILED CHECK</div><div class="v">The last test run failed, even if a pipe hid the exit code.</div></div>
+  <div class="chip"><div class="k">FAKE RECEIPT</div><div class="v">The Receipt cites a command that never ran.</div></div>
+  <div class="chip"><div class="k">INVENTED OUTPUT</div><div class="v">The pasted output is not what the command printed.</div></div>
+</div>
+<div class="note">Blocks at most once per turn: the hook steps aside when Claude Code reports it is already continuing from a block.</div>
+</div></body></html>

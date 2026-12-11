@@ -1,0 +1,14 @@
+{
+  "name": "receipts",
+  "displayName": "receipts",
+  "version": "0.1.0",
+  "description": "Makes your coding agent show proof (a Receipt from a command it actually ran) before it can say done, fixed, works or passing.",
+  "author": {
+    "name": "Athul Iyju Jacob",
+    "url": "https://github.com/aijacob"
+  },
+  "homepage": "https://github.com/aijacob/receipts",
+  "repository": "https://github.com/aijacob/receipts",
+  "license": "MIT",
+  "keywords": ["verification", "stop-hook", "testing", "agent-honesty", "receipts"]
+}

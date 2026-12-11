@@ -1,0 +1,19 @@
+name: receipts
+
+# This repo checks its own pull requests with its own Action.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, labeled]
+
+permissions:
+  contents: read
+
+jobs:
+  receipts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./
+        with:
+          mode: strict
+          only-bots: false

@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/aijacob/receipts/main/schema/receipts.schema.json",
+  "title": "receipts configuration (.receipts.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "mode": {
+      "description": "strict blocks unproven claims, warn shows a warning and allows, off disables the hook. RECEIPTS_MODE overrides this.",
+      "enum": ["strict", "warn", "off"],
+      "default": "strict"
+    },
+    "blockWith": {
+      "description": "How a block is reported to Claude Code: decision JSON on stdout (json) or the reason on stderr with exit code 2 (exit2).",
+      "enum": ["json", "exit2"],
+      "default": "json"
+    },
+    "claimPhrases": {
+      "description": "Extra phrases that count as success claims. Literal text, any language, matched case-insensitively on word boundaries.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "maxItems": 200,
+      "default": []
+    },
+    "verifyPatterns": {
+      "description": "Extra regular expressions (case-insensitive) for shell commands that count as verification, tested against the whole command and each segment.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "maxItems": 200,
+      "default": []
+    },
+    "log": {
+      "description": "Write decisions to .receipts/log.jsonl in the project (last 1,000 lines, git-ignored automatically).",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

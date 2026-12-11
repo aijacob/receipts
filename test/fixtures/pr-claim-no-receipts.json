@@ -1,0 +1,11 @@
+{
+  "pull_request": {
+    "number": 7,
+    "body": "## Summary\nFixed the flaky login test. All tests pass.\n",
+    "user": {
+      "login": "claude[bot]",
+      "type": "Bot"
+    },
+    "labels": []
+  }
+}

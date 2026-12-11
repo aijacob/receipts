@@ -1,0 +1,11 @@
+{
+  "pull_request": {
+    "number": 8,
+    "body": "## Summary\nFixed the flaky login test. All tests pass.\n\n## Receipts\n\n```\n$ npm test\nTests:       14 passed, 14 total\n```\n",
+    "user": {
+      "login": "claude[bot]",
+      "type": "Bot"
+    },
+    "labels": []
+  }
+}

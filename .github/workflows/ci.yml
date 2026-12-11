@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: test (${{ matrix.os }}, node ${{ matrix.node }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - name: CLI smoke test
+        run: |
+          node bin/receipts.js --version
+          node bin/receipts.js check test/fixtures/claim-with-evidence.jsonl
+      - name: Hook smoke test (must block)
+        shell: bash
+        run: |
+          out=$(node -e "process.stdout.write(JSON.stringify({hook_event_name:'Stop',stop_hook_active:false,cwd:process.cwd(),transcript_path:'test/fixtures/claim-without-evidence.jsonl'}))" | node hooks/stop.mjs)
+          echo "$out"
+          echo "$out" | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8'));if(d.decision!=='block')process.exit(1)"

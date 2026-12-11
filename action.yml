@@ -1,0 +1,18 @@
+name: 'receipts: PR proof check'
+description: 'Fails a pull request whose description claims tests pass or a bug is fixed without a "## Receipts" section showing a command and its output.'
+author: 'Athul Iyju Jacob'
+branding:
+  icon: 'check-square'
+  color: 'green'
+inputs:
+  mode:
+    description: '"strict" fails the check, "warn" only annotates.'
+    required: false
+    default: 'strict'
+  only-bots:
+    description: 'When "true", only enforce on PRs from bot accounts or with the "ai-generated" label.'
+    required: false
+    default: 'true'
+runs:
+  using: 'node24'
+  main: 'action/index.js'

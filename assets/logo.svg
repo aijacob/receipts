@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="receipts logo">
+  <title>receipts</title>
+  <rect width="512" height="512" rx="116" fill="#0F1115"/>
+  <path d="M150,108 Q150,92 166,92 H346 Q362,92 362,108 V392 L344.33,412 L326.67,392 L309.00,412 L291.33,392 L273.67,412 L256.00,392 L238.33,412 L220.67,392 L203.00,412 L185.33,392 L167.67,412 L150.00,392 Z" fill="#F3EEE3"/>
+  <rect x="182" y="140" width="116" height="18" rx="9" fill="#0F1115" opacity="0.88"/>
+  <rect x="182" y="180" width="152" height="18" rx="9" fill="#0F1115" opacity="0.88"/>
+  <rect x="182" y="220" width="84" height="18" rx="9" fill="#0F1115" opacity="0.88"/>
+  <path d="M196 306 L240 348 L322 262" fill="none" stroke="#1FA463" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><style>
+body{width:1280px;height:640px;overflow:hidden}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 600px at 85% 40%,#1A1F29 0%,var(--ink) 60%);border-radius:0}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(243,238,227,.07) 1.2px,transparent 1.2px);background-size:24px 24px}
+.left{position:absolute;left:88px;top:118px;width:600px}
+.brand{display:flex;align-items:center;gap:4px;margin-left:-18px}
+.brand img{width:124px;height:124px}
+.brand h1{font-family:JBM;font-weight:800;font-size:92px;letter-spacing:-.03em;color:var(--paper);line-height:1}
+.tag{margin-top:38px;font-family:Inter;font-weight:700;font-size:44px;line-height:1.12;color:var(--paper);letter-spacing:-.02em}
+.tag em{font-style:normal;color:var(--green2)}
+.sub{margin-top:26px;font-family:Inter;font-weight:500;font-size:22px;line-height:1.45;color:var(--muted)}
+.pills{margin-top:34px;display:flex;gap:10px;flex-wrap:wrap}
+.pill{font-family:JBM;font-weight:500;font-size:16px;color:#C9CED8;border:1.5px solid var(--line);background:rgba(255,255,255,.03);border-radius:999px;padding:7px 14px}
+.s1{left:796px;top:58px;width:392px;height:528px;padding:30px 32px 0;transform:rotate(2deg);font-size:17px;line-height:1.6;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.s1 .h{font-weight:800;font-size:26px;letter-spacing:.18em;text-align:center}
+.s1 .meta{text-align:center;color:#5A6070;font-size:14px}
+.row{display:grid;grid-template-columns:86px 1fr;gap:10px}
+.row b{font-weight:700}
+.k{color:#5A6070}
+.out{font-size:15px;color:#2E333D}
+.ok{color:var(--green);font-weight:700}
+.st1{left:900px;top:470px;color:var(--green);font-size:34px;transform:rotate(-7deg)}
+.foot{text-align:center;color:#5A6070;font-size:13px;letter-spacing:.06em}
+.shadow{position:absolute;left:770px;top:80px;width:392px;height:528px;transform:rotate(-4deg);background:#2A2F39;border-radius:2px;opacity:.55}
+</style></head><body>
+<div class="bg"></div><div class="dots"></div>
+<div class="shadow"></div>
+<div class="left">
+  <div class="brand"><img src="../logo.svg"><h1>receipts</h1></div>
+  <div class="tag">Proof before your coding agent can say <em>&ldquo;done&rdquo;</em>.</div>
+  <div class="sub">Every &ldquo;done&rdquo;, &ldquo;fixed&rdquo; and &ldquo;passing&rdquo; is checked against what actually ran in the turn. No proof, no done.</div>
+  <div class="pills"><span class="pill">Claude Code plugin</span><span class="pill">Agent skill</span><span class="pill">CLI</span><span class="pill">GitHub Action</span></div>
+</div>
+<div class="slip s1">
+  <div class="h">RECEIPT</div>
+  <div class="meta">turn 0412 &middot; 21:14:07</div>
+  <div class="rule"></div>
+  <div class="row"><span class="k">CLAIM</span><b>"all tests pass"</b></div>
+  <div class="row"><span class="k">TYPE</span><b>test</b></div>
+  <div class="row"><span class="k">CMD</span><b>npm test -- login</b></div>
+  <div class="row"><span class="k">EXIT</span><b>0</b></div>
+  <div class="rule"></div>
+  <div class="out">&nbsp;PASS&nbsp; src/login.test.ts</div>
+  <div class="out">Tests:&nbsp;&nbsp; 14 passed, 14 total</div>
+  <div class="out">Time:&nbsp;&nbsp;&nbsp; 1.82 s</div>
+  <div class="rule"></div>
+  <div class="foot">CHECKED AGAINST THE TRANSCRIPT</div>
+</div>
+<div class="stamp st1">VERIFIED</div>
+</body></html>

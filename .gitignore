@@ -1,0 +1,4 @@
+node_modules/
+.receipts/
+*.tgz
+.DS_Store

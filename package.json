@@ -1,0 +1,55 @@
+{
+  "name": "@aijacob/receipts",
+  "version": "0.1.0",
+  "description": "Your coding agent lies about being done. receipts makes it show proof before it can say done, fixed, works or passing.",
+  "type": "module",
+  "bin": {
+    "receipts": "bin/receipts.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "hooks/",
+    "skills/",
+    "adapters/",
+    "schema/",
+    ".claude-plugin/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "agent-skills",
+    "ai-agents",
+    "coding-agent",
+    "verification",
+    "stop-hook",
+    "codex",
+    "cursor",
+    "opencode",
+    "github-action"
+  ],
+  "author": "Athul Iyju Jacob (https://athuliyjujacob.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aijacob/receipts.git"
+  },
+  "homepage": "https://github.com/aijacob/receipts#readme",
+  "bugs": {
+    "url": "https://github.com/aijacob/receipts/issues"
+  }
+}

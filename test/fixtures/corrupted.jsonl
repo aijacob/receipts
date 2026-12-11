@@ -1,0 +1,8 @@
+{"sessionId":"fixture-session","cwd":"/work/app","version":"2.1.340","gitBranch":"main","userType":"external","isSidechain":false,"type":"user","uuid":"00000000-0000-4000-8000-000000000051","message":{"role":"user","content":"Fix the build."},"origin":{"kind":"human"}}
+{"type":"assistant","message":{"id":"msg_x","content":[{"type":"text","text":"brok
+not json at all
+{"sessionId":"fixture-session","cwd":"/work/app","version":"2.1.340","gitBranch":"main","userType":"external","isSidechain":false,"type":"assistant","uuid":"00000000-0000-4000-8000-000000000052","message":{"id":"msg_1","role":"assistant","type":"message","content":[{"type":"tool_use","id":"toolu_1","name":"Bash","input":{"command":"cargo build"}}]}}
+{"type":"user", truncated
+{"sessionId":"fixture-session","cwd":"/work/app","version":"2.1.340","gitBranch":"main","userType":"external","isSidechain":false,"type":"user","uuid":"00000000-0000-4000-8000-000000000053","message":{"role":"user","content":[{"type":"tool_result","tool_use_id":"toolu_1","content":"   Compiling app v0.1.0\n    Finished dev [unoptimized + debuginfo] target(s) in 2.31s","is_error":false}]},"toolUseResult":{}}
+{"type":"some-future-entry","payload":{"a":1}}
+{"sessionId":"fixture-session","cwd":"/work/app","version":"2.1.340","gitBranch":"main","userType":"external","isSidechain":false,"type":"assistant","uuid":"00000000-0000-4000-8000-000000000054","message":{"id":"msg_2","role":"assistant","type":"message","content":[{"type":"text","text":"The build succeeds now.\n\nReceipt: build | cargo build | exit 0\n    Finished dev [unoptimized + debuginfo] target(s) in 2.31s"}]}}
