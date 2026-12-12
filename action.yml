@@ -1,5 +1,5 @@
 name: 'receipts: PR proof check'
-description: 'Fails a pull request whose description claims tests pass or a bug is fixed without a "## Receipts" section showing a command and its output.'
+description: 'Fails PRs that claim tests pass or a bug is fixed without a ## Receipts section showing the command and its real output.'
 author: 'Athul Iyju Jacob'
 branding:
   icon: 'check-square'

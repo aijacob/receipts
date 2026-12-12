@@ -1,6 +1,6 @@
 {
   "name": "@aijacob/receipts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your coding agent lies about being done. receipts makes it show proof before it can say done, fixed, works or passing.",
   "type": "module",
   "bin": {

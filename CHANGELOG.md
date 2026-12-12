@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-12
+
+### Fixed
+
+- Shortened the GitHub Action description to fit the Marketplace's 125-character limit. No behaviour changes.
+
 ## [0.1.0] - 2026-12-11
 
 ### Added

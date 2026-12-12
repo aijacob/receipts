@@ -1,7 +1,7 @@
 {
   "name": "receipts",
   "displayName": "receipts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Makes your coding agent show proof (a Receipt from a command it actually ran) before it can say done, fixed, works or passing.",
   "author": {
     "name": "Athul Iyju Jacob",

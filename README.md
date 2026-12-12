@@ -147,7 +147,7 @@ jobs:
   receipts:
     runs-on: ubuntu-latest
     steps:
-      - uses: aijacob/receipts@v0.1.0
+      - uses: aijacob/receipts@v0.1.1
         with:
           mode: strict      # or "warn" to annotate without failing
           only-bots: true   # only PRs from bot accounts or labelled "ai-generated"

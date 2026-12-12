@@ -89,3 +89,10 @@ test('action.yml declares the inputs and a supported runtime', () => {
   assert.match(yml, /\n  mode:\n/);
   assert.match(yml, /\n  only-bots:\n[\s\S]*default: 'true'/);
 });
+
+test('action.yml description fits the Marketplace limit (under 125 characters)', () => {
+  const yml = fs.readFileSync(path.join(ROOT, 'action.yml'), 'utf8');
+  const m = yml.match(/^description:\s*'(.*)'\s*$/m);
+  assert.ok(m, 'description line found');
+  assert.ok(m[1].length < 125, `description is ${m[1].length} characters`);
+});
