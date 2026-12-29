@@ -9,6 +9,6 @@
   },
   "homepage": "https://github.com/aijacob/receipts",
   "repository": "https://github.com/aijacob/receipts",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "keywords": ["verification", "stop-hook", "testing", "agent-honesty", "receipts"]
 }

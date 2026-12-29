@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-blue.svg" alt="License: Apache 2.0"></a>
   <a href="https://www.npmjs.com/package/@aijacob/receipts"><img src="https://img.shields.io/npm/v/@aijacob/receipts.svg" alt="npm version"></a>
   <a href="https://github.com/aijacob/receipts/actions/workflows/ci.yml"><img src="https://github.com/aijacob/receipts/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
@@ -190,4 +190,10 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Se
 
 ## License
 
-[MIT](LICENSE) &copy; 2026 Athul Iyju Jacob
+[Apache 2.0](LICENSE) &copy; 2026 Athul Iyju Jacob
+
+**Using receipts in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/receipts/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with receipts](https://img.shields.io/badge/made_with-receipts-blue)](https://github.com/aijacob/receipts)
+```

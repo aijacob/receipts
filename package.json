@@ -21,6 +21,7 @@
     ".claude-plugin/",
     "README.md",
     "LICENSE",
+    "NOTICE",
     "CHANGELOG.md"
   ],
   "scripts": {
@@ -43,7 +44,7 @@
     "github-action"
   ],
   "author": "Athul Iyju Jacob (https://athuliyjujacob.com)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aijacob/receipts.git"
